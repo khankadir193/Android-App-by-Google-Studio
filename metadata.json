@@ -1,0 +1,6 @@
+{
+  "name": "LifePilot",
+  "description": "Comprehensive personal life management app combining smart tasks, habit tracking, goal milestones, daily cockpit planning, and productivity insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

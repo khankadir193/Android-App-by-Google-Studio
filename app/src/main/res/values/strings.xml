@@ -1,0 +1,133 @@
+<resources>
+    <string name="app_name">LifePilot</string>
+    <string name="nav_today">Today</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_habits">Habits</string>
+    <string name="nav_goals">Goals</string>
+    <string name="nav_insights">Insights</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- General / Actions -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_add">Add</string>
+    <string name="action_close">Close</string>
+    <string name="action_filter">Filter</string>
+    <string name="action_search">Search</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_complete">Complete</string>
+    <string name="action_view_all">View All</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_export">Export Data</string>
+    <string name="action_import">Import Data</string>
+    <string name="action_get_started">Get Started</string>
+    <string name="action_skip">Skip</string>
+
+    <!-- Today Screen -->
+    <string name="today_greeting_morning">Good morning</string>
+    <string name="today_greeting_afternoon">Good afternoon</string>
+    <string name="today_greeting_evening">Good evening</string>
+    <string name="today_subtitle">Here is your daily cockpit overview</string>
+    <string name="today_focus_title">Today\'s Primary Focus</string>
+    <string name="today_focus_placeholder">Tap to set your #1 target for today…</string>
+    <string name="today_tasks_title">Tasks For Today</string>
+    <string name="today_habits_title">Daily Habits</string>
+    <string name="today_reflection_title">Daily Check-In &amp; Mood</string>
+    <string name="today_all_caught_up">You are all caught up for today!</string>
+    <string name="today_no_habits">No habits scheduled for this time of day.</string>
+
+    <!-- Tasks Screen -->
+    <string name="tasks_title">Tasks &amp; Action Items</string>
+    <string name="tasks_search_hint">Search tasks by title, note, or tag…</string>
+    <string name="tasks_new_task">New Task</string>
+    <string name="tasks_empty_title">No tasks found</string>
+    <string name="tasks_empty_subtitle">Create a task to kickstart your productivity journey</string>
+    <string name="task_title_label">Task Title</string>
+    <string name="task_title_error">Task title cannot be blank</string>
+    <string name="task_description_label">Notes &amp; Details (Optional)</string>
+    <string name="task_priority_label">Priority</string>
+    <string name="task_priority_low">Low</string>
+    <string name="task_priority_medium">Medium</string>
+    <string name="task_priority_high">High</string>
+    <string name="task_priority_urgent">Urgent</string>
+    <string name="task_category_label">Category</string>
+    <string name="task_due_date_label">Due Date</string>
+    <string name="task_due_time_label">Due Time</string>
+    <string name="task_subtasks_label">Subtasks</string>
+    <string name="task_add_subtask">Add Subtask</string>
+    <string name="task_linked_goal">Linked Goal (Optional)</string>
+    <string name="task_created_success">Task created successfully</string>
+    <string name="task_updated_success">Task updated successfully</string>
+    <string name="task_deleted_success">Task moved to trash</string>
+
+    <!-- Habits Screen -->
+    <string name="habits_title">Habit Forge</string>
+    <string name="habits_new_habit">Create Habit</string>
+    <string name="habits_streak_days">%1$d day streak</string>
+    <string name="habits_frequency_daily">Daily</string>
+    <string name="habits_frequency_weekdays">Weekdays</string>
+    <string name="habits_frequency_custom">Custom</string>
+    <string name="habits_time_morning">Morning</string>
+    <string name="habits_time_afternoon">Afternoon</string>
+    <string name="habits_time_evening">Evening</string>
+    <string name="habits_time_anytime">Anytime</string>
+    <string name="habit_name_label">Habit Name</string>
+    <string name="habit_name_error">Habit name cannot be blank</string>
+    <string name="habit_target_days_label">Target Days Per Week</string>
+    <string name="habit_time_slot_label">Preferred Time Slot</string>
+    <string name="habit_icon_label">Habit Icon</string>
+    <string name="habit_color_label">Habit Accent Color</string>
+    <string name="habit_empty_title">Build Life-Changing Habits</string>
+    <string name="habit_empty_subtitle">Small daily actions compound into extraordinary achievements.</string>
+    <string name="habit_created_success">Habit created successfully</string>
+    <string name="habit_completed_msg">Great job! Keep the streak alive!</string>
+
+    <!-- Goals Screen -->
+    <string name="goals_title">Long-Term Goals</string>
+    <string name="goals_new_goal">New Goal</string>
+    <string name="goal_title_label">Goal Title</string>
+    <string name="goal_title_error">Goal title cannot be blank</string>
+    <string name="goal_category_label">Life Domain / Category</string>
+    <string name="goal_target_date_label">Target Achievement Date</string>
+    <string name="goal_milestones_label">Key Milestones</string>
+    <string name="goal_add_milestone">Add Milestone</string>
+    <string name="goal_progress_label">Progress: %1$d%%</string>
+    <string name="goals_empty_title">No Goals Set Yet</string>
+    <string name="goals_empty_subtitle">Define your vision and break it down into actionable milestones.</string>
+
+    <!-- Insights Screen -->
+    <string name="insights_title">Productivity Insights</string>
+    <string name="insights_score_label">LifePilot Score</string>
+    <string name="insights_weekly_trend">7-Day Task Completion</string>
+    <string name="insights_category_breakdown">Time &amp; Energy by Category</string>
+    <string name="insights_habit_consistency">Habit Consistency</string>
+    <string name="insights_total_completed_tasks">%1$d Tasks Completed</string>
+    <string name="insights_active_streaks">%1$d Active Streaks</string>
+    <string name="insights_reflection_history">Recent Mood &amp; Journaling</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Preferences &amp; Data</string>
+    <string name="settings_profile_section">User Profile</string>
+    <string name="settings_user_name_label">Your Name</string>
+    <string name="settings_appearance_section">Appearance</string>
+    <string name="settings_theme_mode">Theme Mode</string>
+    <string name="settings_theme_system">System Default</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_data_section">Data &amp; Backup</string>
+    <string name="settings_export_desc">Backup your tasks, habits, and goals to JSON</string>
+    <string name="settings_import_desc">Restore your data from backup file</string>
+    <string name="settings_reset_data">Clear All Data</string>
+    <string name="settings_reset_confirm">Are you sure you want to delete all tasks, habits, and goals? This action cannot be undone.</string>
+    <string name="settings_about_section">About</string>
+    <string name="settings_version">Version 1.0.0 (Production Build)</string>
+
+    <!-- Dialogs & Prompts -->
+    <string name="dialog_delete_title">Confirm Deletion</string>
+    <string name="dialog_delete_task_msg">Are you sure you want to delete \"%1$s\"?</string>
+    <string name="dialog_delete_habit_msg">Are you sure you want to delete habit \"%1$s\" and its streak history?</string>
+    <string name="dialog_delete_goal_msg">Are you sure you want to delete goal \"%1$s\"?</string>
+</resources>
